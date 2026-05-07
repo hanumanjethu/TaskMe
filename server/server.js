@@ -17,7 +17,7 @@ const app = express()
 
 app.use(
     cors({
-        origin: "*",
+        origin: "https://sunny-inspiration-production.up.railway.app",
         methods: ["GET", "POST", "DELETE", "PUT"],
         credentials: true,
     })
