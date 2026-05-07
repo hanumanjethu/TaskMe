@@ -9,7 +9,7 @@ import routes from "./routes/indexRoute.js"
 
 dotenv.config()
 
-dbConnection()
+await dbConnection()
 
 const PORT = process.env.PORT || 5000
 
